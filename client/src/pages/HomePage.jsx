@@ -1,14 +1,19 @@
 import { useNavigate } from "react-router-dom";
 import AppHeader from "../components/AppHeader";
 import products from "../data/products.js";
+import { UserDataProvider } from "../../contexts/useData.jsx";
 
 function HomePage() {
+
   const navigate = useNavigate();
   return (
     <div>
-      <div className="app-wrapper">
-        <AppHeader />
-      </div>
+      <UserDataProvider>
+        <div className="app-wrapper">
+          <AppHeader />
+        </div>
+      </UserDataProvider>
+
       <div className="product-list">
         {products.map((product) => {
           return (

@@ -5,12 +5,6 @@ import HomePage from "./pages/HomePage.jsx";
 import ViewProductPage from "./pages/ViewProductPage.jsx";
 
 function App() {
-  const userData = {
-    username: "John",
-    avatar: "https://placedog.net/100/100",
-    level: "platinum",
-  };
-
   return (
     <div className="App">
       <Router>
