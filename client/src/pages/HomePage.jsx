@@ -1,9 +1,12 @@
 import { useNavigate } from "react-router-dom";
 import AppHeader from "../components/AppHeader";
 import products from "../data/products.js";
-
+import { use, useContext } from "react";
+import { UserDataContext } from "../App.jsx";
 function HomePage() {
   const navigate = useNavigate();
+  const userData = useContext(UserDataContext);
+
   return (
     <div>
       <div className="app-wrapper">
